@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="stackTitle stackDesc">
+  <title id="stackTitle">Faizan Alam tech stack</title>
+  <desc id="stackDesc">Animated dark-mode orbiting graphic of TypeScript, React, Next.js, Node.js, Fastify, Bun, TanStack Query, and Tailwind CSS.</desc>
+  <defs>
+    <linearGradient id="stackBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#10182b"/>
+    </linearGradient>
+    <linearGradient id="stackAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreFill" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </radialGradient>
+    <pattern id="stackGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.5"/>
+    </pattern>
+    <filter id="stackGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="stackClip">
+      <rect width="1200" height="620" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .orbit-cw { transform-origin: 600px 348px; animation: spinCw 32s linear infinite; }
+    .keep-up { transform-box: fill-box; transform-origin: center; animation: spinCcw 32s linear infinite; }
+    .core-pulse { animation: corePulse 3.8s ease-in-out infinite; }
+    .ring-dash { stroke-dasharray: 6 12; animation: ringDash 16s linear infinite; }
+    @keyframes spinCw { to { transform: rotate(360deg); } }
+    @keyframes spinCcw { to { transform: rotate(-360deg); } }
+    @keyframes corePulse {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+    @keyframes ringDash { to { stroke-dashoffset: -220; } }
+  </style>
+
+  <g clip-path="url(#stackClip)">
+    <rect width="1200" height="620" fill="url(#stackBg)"/>
+    <rect width="1200" height="620" fill="url(#stackGrid)"/>
+    <rect x="18" y="18" width="1164" height="584" rx="18" fill="none" stroke="url(#stackAccent)" stroke-width="1.3" opacity="0.45"/>
+
+    <text x="600" y="58" text-anchor="middle" fill="#67e8f9" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" letter-spacing="2.4">TECH STACK</text>
+    <text x="600" y="88" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="700">Tools I build with</text>
+
+    <circle class="ring-dash" cx="600" cy="348" r="188" fill="none" stroke="#334155" stroke-width="1.4"/>
+    <circle cx="600" cy="348" r="118" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+
+    <g class="orbit-cw">
+      <g transform="translate(788 348)">
+        <g class="keep-up">
+          <rect x="-62" y="-20" width="124" height="40" rx="20" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.7"/>
+          <text y="5" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">TypeScript</text>
+        </g>
+      </g>
+      <g transform="translate(733 481)">
+        <g class="keep-up">
+          <rect x="-48" y="-20" width="96" height="40" rx="20" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.7"/>
+          <text y="5" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">React</text>
+        </g>
+      </g>
+      <g transform="translate(600 536)">
+        <g class="keep-up">
+          <rect x="-52" y="-20" width="104" height="40" rx="20" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.7"/>
+          <text y="5" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Next.js</text>
+        </g>
+      </g>
+      <g transform="translate(467 481)">
+        <g class="keep-up">
+          <rect x="-54" y="-20" width="108" height="40" rx="20" fill="#0f172a" stroke="#34d399" stroke-opacity="0.7"/>
+          <text y="5" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Node.js</text>
+        </g>
+      </g>
+      <g transform="translate(412 348)">
+        <g class="keep-up">
+          <rect x="-54" y="-20" width="108" height="40" rx="20" fill="#0f172a" stroke="#f472b6" stroke-opacity="0.65"/>
+          <text y="5" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Fastify</text>
+        </g>
+      </g>
+      <g transform="translate(467 215)">
+        <g class="keep-up">
+          <rect x="-42" y="-20" width="84" height="40" rx="20" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.7"/>
+          <text y="5" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Bun</text>
+        </g>
+      </g>
+      <g transform="translate(600 160)">
+        <g class="keep-up">
+          <rect x="-78" y="-20" width="156" height="40" rx="20" fill="#0f172a" stroke="#c084fc" stroke-opacity="0.7"/>
+          <text y="5" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">TanStack Query</text>
+        </g>
+      </g>
+      <g transform="translate(733 215)">
+        <g class="keep-up">
+          <rect x="-70" y="-20" width="140" height="40" rx="20" fill="#0f172a" stroke="#2dd4bf" stroke-opacity="0.7"/>
+          <text y="5" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Tailwind CSS</text>
+        </g>
+      </g>
+    </g>
+
+    <circle class="core-pulse" cx="600" cy="348" r="78" fill="url(#coreGlow)" filter="url(#stackGlow)"/>
+    <circle cx="600" cy="348" r="52" fill="url(#coreFill)" stroke="url(#stackAccent)" stroke-width="2"/>
+    <text x="600" y="344" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">FA</text>
+    <text x="600" y="364" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" letter-spacing="1.2">CORE</text>
+  </g>
+</svg>
