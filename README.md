@@ -14,7 +14,7 @@
 
 | Project | Description | Stack | Links |
 | --- | --- | --- | --- |
-| **jobHunter** | Local-first, MIT-licensed Chrome extension that autofills job application forms from `chrome.storage.local` with no external server or auto-submit. | JavaScript, Chrome Extensions API | [Repo](https://github.com/faizanalam11/jobHunter) |
+| **Prefill** | Local-first, MIT-licensed Chrome extension that fills application forms from `chrome.storage.local` with no account, no server, and never submits the form. | JavaScript, Chrome Extensions API | [Repo](https://github.com/faizanalam11/jobHunter) · [Chrome Web Store](https://chromewebstore.google.com/detail/olaaeanoakclfjgeoccjlpcpigihbipk) |
 | **Portfolio** | Personal developer portfolio showcasing full-stack projects, skills, and experience. | TypeScript, React, Next.js, Tailwind CSS | [Repo](https://github.com/faizanalam11/portfolio) · [Live](https://faizanalam.vercel.app/) |
 | **TubeNoter** | Timestamped YouTube note-taking web app for structured learning. | JavaScript, React | [Repo](https://github.com/faizanalam11/TubeNoter) · [Live](https://tube-noter.vercel.app) |
 | **NewsManiac** | News aggregation web app with category filtering. | JavaScript, React | [Repo](https://github.com/faizanalam11/newsWebsite) · [Live](https://newsmaniac.vercel.app) |
